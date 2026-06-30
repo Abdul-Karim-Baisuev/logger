@@ -101,4 +101,29 @@ Bug reports and pull requests are welcome on GitHub at https://github.com/ruby/l
 
 ## License
 
-The gem is available as open source under the terms of the [BSD-2-Clause](BSDL).
+The gem is available as open source under the terms of the [BSD-2-Clause](BSDL).Task context:
+Please review the current version of the website and identify problems or improvements.
+
+Focus on:
+- Functionality
+- Mobile version
+- Visual quality
+- User experience
+- Trust
+- Conversion
+- Errors
+- Performance
+
+Do not:
+- Do not change production directly
+- Do not delete files
+- Do not touch customer data, payments, accounts, secrets, or access settings
+
+Final report:
+Give me a clear report with:
+- What was checked
+- What works well
+- What problems were found
+- Priority level
+- Recommended fixes
+- Whether human approval is needed
